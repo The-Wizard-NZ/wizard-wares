@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { products } from "./lib/products";
 import ProductCard from "./components/ProductCard";
 import { ArrowRight, Package, Star, Shield } from "lucide-react";
@@ -9,18 +10,23 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-6 overflow-hidden">
+      <section className="relative min-h-[90vh] flex flex-col items-center justify-center text-center px-6 overflow-hidden">
         {/* Ambient glow */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-gold/5 blur-3xl" />
           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-ember/5 blur-3xl" />
         </div>
 
-        <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">Trading Card Specialists</p>
-        <h1 className="font-display text-5xl md:text-7xl text-parchment leading-tight max-w-4xl mb-6">
-          The cards you need.<br />
-          <span className="text-gold">Nothing you don't.</span>
-        </h1>
+        <Image
+          src="/logo-primary.png"
+          alt="Wizard & Wares"
+          width={320}
+          height={320}
+          className="mb-8 opacity-95"
+          priority
+        />
+
+        <p className="text-xs uppercase tracking-[0.3em] text-gold mb-5">Trading Card Specialists</p>
         <p className="text-mist text-lg max-w-xl mb-10 leading-relaxed">
           Sealed product, competitive singles, and premium accessories — curated for collectors and players who know what they're after.
         </p>

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -18,9 +19,15 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-gold/20 bg-ink/95 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 group">
-          <span className="text-2xl">🧙</span>
-          <span className="font-display text-xl tracking-wide text-parchment group-hover:text-gold transition-colors">
-            Wizard <span className="text-gold">&</span> Wares
+          <Image
+            src="/logo-icon.png"
+            alt="Wizard & Wares"
+            width={38}
+            height={38}
+            className="opacity-90 group-hover:opacity-100 transition-opacity"
+          />
+          <span className="font-display text-lg tracking-wide text-parchment group-hover:text-gold transition-colors">
+            wizard <span className="text-gold">&</span> wares
           </span>
         </Link>
 

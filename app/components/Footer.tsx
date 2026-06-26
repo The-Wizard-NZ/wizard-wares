@@ -1,14 +1,15 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   return (
     <footer className="border-t border-gold/20 mt-24 py-12 px-6">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
         <div>
-          <div className="flex items-center gap-2 mb-3">
-            <span className="text-xl">🧙</span>
+          <div className="flex items-center gap-3 mb-4">
+            <Image src="/logo-icon.png" alt="Wizard & Wares" width={36} height={36} className="opacity-90" />
             <span className="font-display text-lg text-parchment">
-              Wizard <span className="text-gold">&</span> Wares
+              wizard <span className="text-gold">&</span> wares
             </span>
           </div>
           <p className="text-mist text-sm leading-relaxed">
